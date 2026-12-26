@@ -10,7 +10,7 @@ Agent 评测是三个独立问题：基准决定测什么，评测框架让运�
 
 只收录公开项目或开放基准。Star 数是 2026-12-26 的热度快照，不代表推荐强度。优先选择你能真正运行环境、也能读到评分代码的基准。
 
-**快照日期 2026-12-26** · **38 个条目** · **6 个分节** · **37 个 GitHub 仓库**
+**快照日期 2026-12-26** · **41 个条目** · **6 个分节** · **40 个 GitHub 仓库**
 
 ## 按约束选型
 
@@ -24,6 +24,19 @@ Agent 评测是三个独立问题：基准决定测什么，评测框架让运�
 | 衡量函数调用准确率 | [Gorilla / BFCL](https://github.com/ShishirPatil/gorilla) |
 | 测能操作桌面、浏览器或手机的 Agent | [OSWorld](https://github.com/xlang-ai/OSWorld) |
 | 追踪并评估线上 LLM/Agent 调用 | [Langfuse](https://github.com/langfuse/langfuse) |
+
+## AI Builder 系列
+
+本清单是 AI Builder 六个合集之一，从本地运行到自主科研，覆盖构建 AI 系统的主要层：
+
+| 合集 | 关注点 |
+| --- | --- |
+| [Agent 记忆](https://github.com/Serennity007/awesome-agent-memory) | 记忆层、时序图谱、基准与论文 |
+| [Agent 评测](https://github.com/Serennity007/awesome-agent-evals) | Agent 基准、评测框架与可观测性工具 |
+| [本地 AI](https://github.com/Serennity007/awesome-local-ai) | 推理运行时、桌面应用、端侧部署与本地微调 |
+| [LLM 推理](https://github.com/Serennity007/awesome-llm-reasoning) | 开源推理模型、RLVR 后训练、推理时计算与基准 |
+| [AI 科学家](https://github.com/Serennity007/awesome-ai-scientists) | 自主科研系统、深度研究与科研 Agent |
+| [合成数据](https://github.com/Serennity007/awesome-synthetic-data) | 数据生成、治理、开放数据集与表格/医疗模拟 |
 
 ## 目录
 
@@ -46,6 +59,7 @@ Agent 评测是三个独立问题：基准决定测什么，评测框架让运�
 | [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) | 容器化的命令行任务，用来端到端衡量终端 Agent 表现，附带任务环境与运行器。 | 1.3k |
 | [MLE-bench](https://github.com/openai/mle-bench) | 由 Kaggle 竞赛构建的机器学习工程基准，带时间和算力约束。 | 1.8k |
 | [ASTA-Bench](https://github.com/allenai/asta-bench) | 评估 AI Agent 完成数据驱动科研任务的基准套件。 | 148 |
+| [SWE-smith](https://github.com/SWE-bench/SWE-smith) | 批量生成合成软件工程任务与代码破坏，用于训练或压力测试 SWE Agent。 | 855 |
 
 ## 计算机操作、Web Agent 与知识工作
 
@@ -62,6 +76,7 @@ Agent 评测是三个独立问题：基准决定测什么，评测框架让运�
 | [TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) | 模拟软件公司：带长程任务、同事、工具与代码库，供自主 Agent 在其中工作。 | 841 |
 | [AssistantBench](https://github.com/oriyor/assistantbench) | 让 Web Agent 处理真实、耗时的助理任务，需要搜索、浏览和整合信息。 | 72 |
 | [GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) | 真实世界问题的通用助手基准，需要推理、浏览与工具使用；以 Hugging Face 数据集发布。 | — |
+| [BrowserGym](https://github.com/ServiceNow/BrowserGym) | Gym 风格环境，用统一的浏览器 Agent 任务、观察与动作接口连接多个 Web 基准。 | 1.5k |
 
 ## 工具使用、API 调用与多轮交互
 
@@ -105,6 +120,7 @@ Agent 评测是三个独立问题：基准决定测什么，评测框架让运�
 | [Helicone](https://github.com/Helicone/helicone) | LLM 可观测性与网关层：通过代理或异步日志采集请求、成本、延迟和评测。 | 6.3k |
 | [LangWatch](https://github.com/langwatch/langwatch) | 面向平台团队的开源 Agent 可观测性与评测：追踪、测试、路由和治理 Agent 流量。 | 5.1k |
 | [Agenta](https://github.com/Agenta-AI/agenta) | 用于构建和运营 LLM Agent 的工作台，包含 prompt 管理、评测与可观测性。 | 5.0k |
+| [OpenInference](https://github.com/Arize-ai/openinference) | 面向 LLM、RAG 与 Agent 应用的 OpenTelemetry 埋点规范及 Python/JS 包。 | 1.4k |
 
 ## 可运行的 Agent 基线
 

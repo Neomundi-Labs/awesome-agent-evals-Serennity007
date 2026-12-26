@@ -10,7 +10,7 @@ Agent evaluation is three separate problems: a benchmark defines what to measure
 
 Every entry is a public project or open benchmark. Star counts are a popularity snapshot from 2026-12-26, not an endorsement. Prefer benchmarks whose environments you can actually run and whose grading code you can inspect.
 
-**Snapshot 2026-12-26** · **38 entries** · **6 sections** · **37 GitHub repositories**
+**Snapshot 2026-12-26** · **41 entries** · **6 sections** · **40 GitHub repositories**
 
 ## Pick by constraint
 
@@ -24,6 +24,19 @@ Every entry is a public project or open benchmark. Star counts are a popularity 
 | Measure function-calling accuracy | [Gorilla / BFCL](https://github.com/ShishirPatil/gorilla) |
 | Test agents that operate a desktop, browser or phone | [OSWorld](https://github.com/xlang-ai/OSWorld) |
 | Trace and evaluate production LLM/agent calls | [Langfuse](https://github.com/langfuse/langfuse) |
+
+## The AI Builder series
+
+This list is one of six AI Builder collections, covering the layers of building AI systems from local runtimes to autonomous research:
+
+| Collection | Focus |
+| --- | --- |
+| [Agent Memory](https://github.com/Serennity007/awesome-agent-memory) | Memory layers, temporal graphs, benchmarks and papers |
+| [Agent Evals](https://github.com/Serennity007/awesome-agent-evals) | Agent benchmarks, evaluation frameworks and observability |
+| [Local AI](https://github.com/Serennity007/awesome-local-ai) | Inference runtimes, desktop apps, on-device deployment and local tuning |
+| [LLM Reasoning](https://github.com/Serennity007/awesome-llm-reasoning) | Open reasoning models, RLVR, inference-time compute and benchmarks |
+| [AI Scientists](https://github.com/Serennity007/awesome-ai-scientists) | Autonomous research systems, deep research and scientific agents |
+| [Synthetic Data](https://github.com/Serennity007/awesome-synthetic-data) | Generation, curation, open datasets and tabular/health simulation |
 
 ## Contents
 
@@ -46,6 +59,7 @@ Long-horizon tasks where the agent edits an environment and the grader checks th
 | [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) | Containerized command-line tasks for measuring end-to-end terminal agent performance, with task environments and a runner. | 1.3k |
 | [MLE-bench](https://github.com/openai/mle-bench) | Machine-learning engineering benchmark built from Kaggle competitions, with time and compute constraints. | 1.8k |
 | [ASTA-Bench](https://github.com/allenai/asta-bench) | Benchmark suite for AI agents performing data-driven scientific research tasks. | 148 |
+| [SWE-smith](https://github.com/SWE-bench/SWE-smith) | Generates large quantities of synthetic software-engineering tasks and breakages for training or stress-testing SWE agents. | 855 |
 
 ## Computer use, web agents and knowledge work
 
@@ -62,6 +76,7 @@ Interactive environments with observations, actions and goal checks. Look at res
 | [TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) | Simulated software company with long-horizon tasks, coworkers, tools and codebases for autonomous agents. | 841 |
 | [AssistantBench](https://github.com/oriyor/assistantbench) | Web agents on realistic, time-consuming assistant tasks that require searching, browsing and aggregating information. | 72 |
 | [GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) | General assistant benchmark of real-world questions that require reasoning, browsing and tool use; distributed as a Hugging Face dataset. | — |
+| [BrowserGym](https://github.com/ServiceNow/BrowserGym) | Gym-style environment that standardizes browser-agent tasks, observations and actions across multiple web benchmarks. | 1.5k |
 
 ## Tool use, API calling and multi-turn interaction
 
@@ -105,6 +120,7 @@ Telemetry platforms for inspecting prompts, tool calls, latency, token cost and 
 | [Helicone](https://github.com/Helicone/helicone) | LLM observability and gateway layer: one-line proxy or async logging for requests, cost, latency and evaluations. | 6.3k |
 | [LangWatch](https://github.com/langwatch/langwatch) | Open-source agent observability and evaluation for platform teams: trace, test, route and govern agent traffic. | 5.1k |
 | [Agenta](https://github.com/Agenta-AI/agenta) | Workspace for building and operating LLM agents with prompt management, evaluation and observability. | 5.0k |
+| [OpenInference](https://github.com/Arize-ai/openinference) | OpenTelemetry instrumentation specs and Python/JS packages for tracing LLM, RAG and agent applications. | 1.4k |
 
 ## Runnable agent baselines
 

@@ -50,7 +50,8 @@
         {"name": "Multi-SWE-bench", "type": "benchmark", "url": "https://github.com/multi-swe-bench/multi-swe-bench", "stars": 368, "desc_en": "Multilingual issue-resolution benchmark extending the SWE-bench setup beyond Python.", "desc_zh": "把 SWE-bench 的设题方式扩展到 Python 之外的多语言 issue 修复基准。"},
         {"name": "Terminal-Bench", "type": "benchmark", "url": "https://github.com/harbor-framework/terminal-bench", "stars": 1349, "desc_en": "Containerized command-line tasks for measuring end-to-end terminal agent performance, with task environments and a runner.", "desc_zh": "容器化的命令行任务，用来端到端衡量终端 Agent 表现，附带任务环境与运行器。"},
         {"name": "MLE-bench", "type": "benchmark", "url": "https://github.com/openai/mle-bench", "stars": 1829, "desc_en": "Machine-learning engineering benchmark built from Kaggle competitions, with time and compute constraints.", "desc_zh": "由 Kaggle 竞赛构建的机器学习工程基准，带时间和算力约束。"},
-        {"name": "ASTA-Bench", "type": "benchmark", "url": "https://github.com/allenai/asta-bench", "stars": 148, "desc_en": "Benchmark suite for AI agents performing data-driven scientific research tasks.", "desc_zh": "评估 AI Agent 完成数据驱动科研任务的基准套件。"}
+        {"name": "ASTA-Bench", "type": "benchmark", "url": "https://github.com/allenai/asta-bench", "stars": 148, "desc_en": "Benchmark suite for AI agents performing data-driven scientific research tasks.", "desc_zh": "评估 AI Agent 完成数据驱动科研任务的基准套件。"},
+        {"name": "SWE-smith", "type": "benchmark", "url": "https://github.com/SWE-bench/SWE-smith","stars": 855, "desc_en": "Generates large quantities of synthetic software-engineering tasks and breakages for training or stress-testing SWE agents.", "desc_zh": "批量生成合成软件工程任务与代码破坏，用于训练或压力测试 SWE Agent。"}
       ]
     },
     {
@@ -68,7 +69,8 @@
         {"name": "WorkArena", "type": "benchmark", "url": "https://github.com/ServiceNow/WorkArena", "stars": 285, "desc_en": "Browser-agent benchmark built on ServiceNow; tasks mirror common enterprise knowledge work.", "desc_zh": "构建在 ServiceNow 上的浏览器 Agent 基准，任务贴近企业常见知识工作。"},
         {"name": "TheAgentCompany", "type": "benchmark", "url": "https://github.com/TheAgentCompany/TheAgentCompany", "stars": 841, "desc_en": "Simulated software company with long-horizon tasks, coworkers, tools and codebases for autonomous agents.", "desc_zh": "模拟软件公司：带长程任务、同事、工具与代码库，供自主 Agent 在其中工作。"},
         {"name": "AssistantBench", "type": "benchmark", "url": "https://github.com/oriyor/assistantbench", "stars": 72, "desc_en": "Web agents on realistic, time-consuming assistant tasks that require searching, browsing and aggregating information.", "desc_zh": "让 Web Agent 处理真实、耗时的助理任务，需要搜索、浏览和整合信息。"},
-        {"name": "GAIA", "type": "dataset", "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA", "desc_en": "General assistant benchmark of real-world questions that require reasoning, browsing and tool use; distributed as a Hugging Face dataset.", "desc_zh": "真实世界问题的通用助手基准，需要推理、浏览与工具使用；以 Hugging Face 数据集发布。"}
+        {"name": "GAIA", "type": "dataset", "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA", "desc_en": "General assistant benchmark of real-world questions that require reasoning, browsing and tool use; distributed as a Hugging Face dataset.", "desc_zh": "真实世界问题的通用助手基准，需要推理、浏览与工具使用；以 Hugging Face 数据集发布。"},
+        {"name": "BrowserGym", "type": "framework", "url": "https://github.com/ServiceNow/BrowserGym", "stars": 1467, "desc_en": "Gym-style environment that standardizes browser-agent tasks, observations and actions across multiple web benchmarks.", "desc_zh": "Gym 风格环境，用统一的浏览器 Agent 任务、观察与动作接口连接多个 Web 基准。"}
       ]
     },
     {
@@ -117,7 +119,8 @@
         {"name": "AgentOps", "type": "observability", "url": "https://github.com/AgentOps-AI/agentops", "stars": 6042, "desc_en": "Python SDK for agent monitoring, session replay, cost tracking and benchmarking across common agent frameworks.", "desc_zh": "Python SDK，面向常见 Agent 框架提供监控、会话回放、成本追踪和基准评估。"},
         {"name": "Helicone", "type": "observability", "url": "https://github.com/Helicone/helicone", "stars": 6334, "desc_en": "LLM observability and gateway layer: one-line proxy or async logging for requests, cost, latency and evaluations.", "desc_zh": "LLM 可观测性与网关层：通过代理或异步日志采集请求、成本、延迟和评测。"},
         {"name": "LangWatch", "type": "observability", "url": "https://github.com/langwatch/langwatch", "stars": 5105, "desc_en": "Open-source agent observability and evaluation for platform teams: trace, test, route and govern agent traffic.", "desc_zh": "面向平台团队的开源 Agent 可观测性与评测：追踪、测试、路由和治理 Agent 流量。"},
-        {"name": "Agenta", "type": "observability", "url": "https://github.com/Agenta-AI/agenta", "stars": 5015, "desc_en": "Workspace for building and operating LLM agents with prompt management, evaluation and observability.", "desc_zh": "用于构建和运营 LLM Agent 的工作台，包含 prompt 管理、评测与可观测性。"}
+        {"name": "Agenta", "type": "observability", "url": "https://github.com/Agenta-AI/agenta", "stars": 5015, "desc_en": "Workspace for building and operating LLM agents with prompt management, evaluation and observability.", "desc_zh": "用于构建和运营 LLM Agent 的工作台，包含 prompt 管理、评测与可观测性。"},
+        {"name": "OpenInference", "type": "observability", "url": "https://github.com/Arize-ai/openinference", "stars": 1383, "desc_en": "OpenTelemetry instrumentation specs and Python/JS packages for tracing LLM, RAG and agent applications.", "desc_zh": "面向 LLM、RAG 与 Agent 应用的 OpenTelemetry 埋点规范及 Python/JS 包。"}
       ]
     },
     {

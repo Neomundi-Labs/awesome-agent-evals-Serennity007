@@ -29,14 +29,46 @@
   "contributing_en": "One project or benchmark per PR. Link the canonical repository, state the capability it measures or the job it does, and name one limitation. Dead repositories, closed leaderboards without public tasks and pure SEO submissions are out of scope.",
   "contributing_zh": "每个 PR 只加一个项目或基准。给出规范仓库地址，说明它衡量什么能力或解决什么工程问题，并写出一条局限。停止维护的仓库、没有公开任务的封闭榜单和纯推广内容不收录。",
   "picks": [
-    {"need_en": "Run a repeatable eval suite for an LLM feature or agent", "need_zh": "给 LLM 功能或 Agent 搭可重复的评测套件", "pick": "Inspect AI"},
-    {"need_en": "Evaluate RAG answers for faithfulness and context relevance", "need_zh": "评估 RAG 答案的忠实度与上下文相关性", "pick": "Ragas"},
-    {"need_en": "Put prompt and agent assertions into CI", "need_zh": "把 prompt 与 Agent 断言放进 CI", "pick": "Promptfoo"},
-    {"need_en": "Test a coding agent on real repository issues", "need_zh": "用真实仓库 issue 测编码 Agent", "pick": "SWE-bench"},
-    {"need_en": "Test command-line task completion end to end", "need_zh": "端到端测命令行任务完成能力", "pick": "Terminal-Bench"},
-    {"need_en": "Measure function-calling accuracy", "need_zh": "衡量函数调用准确率", "pick": "Gorilla / BFCL"},
-    {"need_en": "Test agents that operate a desktop, browser or phone", "need_zh": "测能操作桌面、浏览器或手机的 Agent", "pick": "OSWorld"},
-    {"need_en": "Trace and evaluate production LLM/agent calls", "need_zh": "追踪并评估线上 LLM/Agent 调用", "pick": "Langfuse"}
+    {
+      "need_en": "Run a repeatable eval suite for an LLM feature or agent",
+      "need_zh": "给 LLM 功能或 Agent 搭可重复的评测套件",
+      "pick": "Inspect AI"
+    },
+    {
+      "need_en": "Evaluate RAG answers for faithfulness and context relevance",
+      "need_zh": "评估 RAG 答案的忠实度与上下文相关性",
+      "pick": "Ragas"
+    },
+    {
+      "need_en": "Put prompt and agent assertions into CI",
+      "need_zh": "把 prompt 与 Agent 断言放进 CI",
+      "pick": "Promptfoo"
+    },
+    {
+      "need_en": "Test a coding agent on real repository issues",
+      "need_zh": "用真实仓库 issue 测编码 Agent",
+      "pick": "SWE-bench"
+    },
+    {
+      "need_en": "Test command-line task completion end to end",
+      "need_zh": "端到端测命令行任务完成能力",
+      "pick": "Terminal-Bench"
+    },
+    {
+      "need_en": "Measure function-calling accuracy",
+      "need_zh": "衡量函数调用准确率",
+      "pick": "Gorilla / BFCL"
+    },
+    {
+      "need_en": "Test agents that operate a desktop, browser or phone",
+      "need_zh": "测能操作桌面、浏览器或手机的 Agent",
+      "pick": "OSWorld"
+    },
+    {
+      "need_en": "Trace and evaluate production LLM/agent calls",
+      "need_zh": "追踪并评估线上 LLM/Agent 调用",
+      "pick": "Langfuse"
+    }
   ],
   "sections": [
     {
@@ -46,12 +78,54 @@
       "intro_en": "Long-horizon tasks where the agent edits an environment and the grader checks the resulting repository, command history or model artifact.",
       "intro_zh": "长程任务：Agent 修改真实环境，评分器检查最终仓库、命令历史或模型产物。",
       "items": [
-        {"name": "SWE-bench", "type": "benchmark", "url": "https://github.com/SWE-bench/SWE-bench", "stars": 6375, "desc_en": "Real GitHub issues paired with repository snapshots; the agent submits a patch and resolved instances are graded by tests.", "desc_zh": "真实 GitHub issue 配仓库快照；Agent 提交补丁，以测试是否通过判定 resolved。"},
-        {"name": "Multi-SWE-bench", "type": "benchmark", "url": "https://github.com/multi-swe-bench/multi-swe-bench", "stars": 368, "desc_en": "Multilingual issue-resolution benchmark extending the SWE-bench setup beyond Python.", "desc_zh": "把 SWE-bench 的设题方式扩展到 Python 之外的多语言 issue 修复基准。"},
-        {"name": "Terminal-Bench", "type": "benchmark", "url": "https://github.com/harbor-framework/terminal-bench", "stars": 1349, "desc_en": "Containerized command-line tasks for measuring end-to-end terminal agent performance, with task environments and a runner.", "desc_zh": "容器化的命令行任务，用来端到端衡量终端 Agent 表现，附带任务环境与运行器。"},
-        {"name": "MLE-bench", "type": "benchmark", "url": "https://github.com/openai/mle-bench", "stars": 1829, "desc_en": "Machine-learning engineering benchmark built from Kaggle competitions, with time and compute constraints.", "desc_zh": "由 Kaggle 竞赛构建的机器学习工程基准，带时间和算力约束。"},
-        {"name": "ASTA-Bench", "type": "benchmark", "url": "https://github.com/allenai/asta-bench", "stars": 148, "desc_en": "Benchmark suite for AI agents performing data-driven scientific research tasks.", "desc_zh": "评估 AI Agent 完成数据驱动科研任务的基准套件。"},
-        {"name": "SWE-smith", "type": "benchmark", "url": "https://github.com/SWE-bench/SWE-smith","stars": 855, "desc_en": "Generates large quantities of synthetic software-engineering tasks and breakages for training or stress-testing SWE agents.", "desc_zh": "批量生成合成软件工程任务与代码破坏，用于训练或压力测试 SWE Agent。"}
+        {
+          "name": "SWE-bench",
+          "type": "benchmark",
+          "url": "https://github.com/SWE-bench/SWE-bench",
+          "stars": 6375,
+          "desc_en": "Real GitHub issues paired with repository snapshots; the agent submits a patch and resolved instances are graded by tests.",
+          "desc_zh": "真实 GitHub issue 配仓库快照；Agent 提交补丁，以测试是否通过判定 resolved。"
+        },
+        {
+          "name": "Multi-SWE-bench",
+          "type": "benchmark",
+          "url": "https://github.com/multi-swe-bench/multi-swe-bench",
+          "stars": 368,
+          "desc_en": "Multilingual issue-resolution benchmark extending the SWE-bench setup beyond Python.",
+          "desc_zh": "把 SWE-bench 的设题方式扩展到 Python 之外的多语言 issue 修复基准。"
+        },
+        {
+          "name": "Terminal-Bench",
+          "type": "benchmark",
+          "url": "https://github.com/harbor-framework/terminal-bench",
+          "stars": 1349,
+          "desc_en": "Containerized command-line tasks for measuring end-to-end terminal agent performance, with task environments and a runner.",
+          "desc_zh": "容器化的命令行任务，用来端到端衡量终端 Agent 表现，附带任务环境与运行器。"
+        },
+        {
+          "name": "MLE-bench",
+          "type": "benchmark",
+          "url": "https://github.com/openai/mle-bench",
+          "stars": 1829,
+          "desc_en": "Machine-learning engineering benchmark built from Kaggle competitions, with time and compute constraints.",
+          "desc_zh": "由 Kaggle 竞赛构建的机器学习工程基准，带时间和算力约束。"
+        },
+        {
+          "name": "ASTA-Bench",
+          "type": "benchmark",
+          "url": "https://github.com/allenai/asta-bench",
+          "stars": 148,
+          "desc_en": "Benchmark suite for AI agents performing data-driven scientific research tasks.",
+          "desc_zh": "评估 AI Agent 完成数据驱动科研任务的基准套件。"
+        },
+        {
+          "name": "SWE-smith",
+          "type": "benchmark",
+          "url": "https://github.com/SWE-bench/SWE-smith",
+          "stars": 855,
+          "desc_en": "Generates large quantities of synthetic software-engineering tasks and breakages for training or stress-testing SWE agents.",
+          "desc_zh": "批量生成合成软件工程任务与代码破坏，用于训练或压力测试 SWE Agent。"
+        }
       ]
     },
     {
@@ -61,16 +135,85 @@
       "intro_en": "Interactive environments with observations, actions and goal checks. Look at reset cost and grader determinism before adopting one for CI.",
       "intro_zh": "带观察、动作与目标校验的交互环境。用于 CI 前先看环境重置成本和评分器确定性。",
       "items": [
-        {"name": "OSWorld", "type": "benchmark", "url": "https://github.com/xlang-ai/OSWorld", "stars": 3339, "desc_en": "Open-ended computer tasks executed in real operating-system environments through screen, keyboard and mouse actions.", "desc_zh": "通过屏幕、键盘和鼠标动作，在真实操作系统环境中完成开放式计算机任务。"},
-        {"name": "WebArena", "type": "benchmark", "url": "https://github.com/web-arena-x/webarena", "stars": 1658, "desc_en": "Self-hostable websites and realistic browser tasks with functional correctness tests rather than surface-form matching.", "desc_zh": "可自托管的网站与真实浏览器任务，用功能正确性测试而非表层字符串匹配来评分。"},
-        {"name": "VisualWebArena", "type": "benchmark", "url": "https://github.com/web-arena-x/visualwebarena", "stars": 488, "desc_en": "Visual web-agent benchmark where screenshots and visual grounding matter for completing tasks.", "desc_zh": "视觉 Web Agent 基准，完成任务需要理解截图并进行视觉定位。"},
-        {"name": "AndroidWorld", "type": "benchmark", "url": "https://github.com/google-research/android_world", "stars": 1061, "desc_en": "Dynamic Android tasks on emulators for autonomous agents, with programmatic reward checks.", "desc_zh": "在模拟器上运行动态 Android 任务，并用程序化奖励校验自主 Agent。"},
-        {"name": "WindowsAgentArena", "type": "benchmark", "url": "https://github.com/microsoft/WindowsAgentArena", "stars": 932, "desc_en": "Scalable Windows OS platform for multimodal agent evaluation on real applications.", "desc_zh": "可扩展的 Windows 环境，用真实应用评估多模态 Agent。"},
-        {"name": "WorkArena", "type": "benchmark", "url": "https://github.com/ServiceNow/WorkArena", "stars": 285, "desc_en": "Browser-agent benchmark built on ServiceNow; tasks mirror common enterprise knowledge work.", "desc_zh": "构建在 ServiceNow 上的浏览器 Agent 基准，任务贴近企业常见知识工作。"},
-        {"name": "TheAgentCompany", "type": "benchmark", "url": "https://github.com/TheAgentCompany/TheAgentCompany", "stars": 841, "desc_en": "Simulated software company with long-horizon tasks, coworkers, tools and codebases for autonomous agents.", "desc_zh": "模拟软件公司：带长程任务、同事、工具与代码库，供自主 Agent 在其中工作。"},
-        {"name": "AssistantBench", "type": "benchmark", "url": "https://github.com/oriyor/assistantbench", "stars": 72, "desc_en": "Web agents on realistic, time-consuming assistant tasks that require searching, browsing and aggregating information.", "desc_zh": "让 Web Agent 处理真实、耗时的助理任务，需要搜索、浏览和整合信息。"},
-        {"name": "GAIA", "type": "dataset", "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA", "desc_en": "General assistant benchmark of real-world questions that require reasoning, browsing and tool use; distributed as a Hugging Face dataset.", "desc_zh": "真实世界问题的通用助手基准，需要推理、浏览与工具使用；以 Hugging Face 数据集发布。"},
-        {"name": "BrowserGym", "type": "framework", "url": "https://github.com/ServiceNow/BrowserGym", "stars": 1467, "desc_en": "Gym-style environment that standardizes browser-agent tasks, observations and actions across multiple web benchmarks.", "desc_zh": "Gym 风格环境，用统一的浏览器 Agent 任务、观察与动作接口连接多个 Web 基准。"}
+        {
+          "name": "OSWorld",
+          "type": "benchmark",
+          "url": "https://github.com/xlang-ai/OSWorld",
+          "stars": 3339,
+          "desc_en": "Open-ended computer tasks executed in real operating-system environments through screen, keyboard and mouse actions.",
+          "desc_zh": "通过屏幕、键盘和鼠标动作，在真实操作系统环境中完成开放式计算机任务。"
+        },
+        {
+          "name": "WebArena",
+          "type": "benchmark",
+          "url": "https://github.com/web-arena-x/webarena",
+          "stars": 1658,
+          "desc_en": "Self-hostable websites and realistic browser tasks with functional correctness tests rather than surface-form matching.",
+          "desc_zh": "可自托管的网站与真实浏览器任务，用功能正确性测试而非表层字符串匹配来评分。"
+        },
+        {
+          "name": "VisualWebArena",
+          "type": "benchmark",
+          "url": "https://github.com/web-arena-x/visualwebarena",
+          "stars": 488,
+          "desc_en": "Visual web-agent benchmark where screenshots and visual grounding matter for completing tasks.",
+          "desc_zh": "视觉 Web Agent 基准，完成任务需要理解截图并进行视觉定位。"
+        },
+        {
+          "name": "AndroidWorld",
+          "type": "benchmark",
+          "url": "https://github.com/google-research/android_world",
+          "stars": 1061,
+          "desc_en": "Dynamic Android tasks on emulators for autonomous agents, with programmatic reward checks.",
+          "desc_zh": "在模拟器上运行动态 Android 任务，并用程序化奖励校验自主 Agent。"
+        },
+        {
+          "name": "WindowsAgentArena",
+          "type": "benchmark",
+          "url": "https://github.com/microsoft/WindowsAgentArena",
+          "stars": 932,
+          "desc_en": "Scalable Windows OS platform for multimodal agent evaluation on real applications.",
+          "desc_zh": "可扩展的 Windows 环境，用真实应用评估多模态 Agent。"
+        },
+        {
+          "name": "WorkArena",
+          "type": "benchmark",
+          "url": "https://github.com/ServiceNow/WorkArena",
+          "stars": 285,
+          "desc_en": "Browser-agent benchmark built on ServiceNow; tasks mirror common enterprise knowledge work.",
+          "desc_zh": "构建在 ServiceNow 上的浏览器 Agent 基准，任务贴近企业常见知识工作。"
+        },
+        {
+          "name": "TheAgentCompany",
+          "type": "benchmark",
+          "url": "https://github.com/TheAgentCompany/TheAgentCompany",
+          "stars": 841,
+          "desc_en": "Simulated software company with long-horizon tasks, coworkers, tools and codebases for autonomous agents.",
+          "desc_zh": "模拟软件公司：带长程任务、同事、工具与代码库，供自主 Agent 在其中工作。"
+        },
+        {
+          "name": "AssistantBench",
+          "type": "benchmark",
+          "url": "https://github.com/oriyor/assistantbench",
+          "stars": 72,
+          "desc_en": "Web agents on realistic, time-consuming assistant tasks that require searching, browsing and aggregating information.",
+          "desc_zh": "让 Web Agent 处理真实、耗时的助理任务，需要搜索、浏览和整合信息。"
+        },
+        {
+          "name": "GAIA",
+          "type": "dataset",
+          "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+          "desc_en": "General assistant benchmark of real-world questions that require reasoning, browsing and tool use; distributed as a Hugging Face dataset.",
+          "desc_zh": "真实世界问题的通用助手基准，需要推理、浏览与工具使用；以 Hugging Face 数据集发布。"
+        },
+        {
+          "name": "BrowserGym",
+          "type": "framework",
+          "url": "https://github.com/ServiceNow/BrowserGym",
+          "stars": 1467,
+          "desc_en": "Gym-style environment that standardizes browser-agent tasks, observations and actions across multiple web benchmarks.",
+          "desc_zh": "Gym 风格环境，用统一的浏览器 Agent 任务、观察与动作接口连接多个 Web 基准。"
+        }
       ]
     },
     {
@@ -80,11 +223,46 @@
       "intro_en": "Benchmarks that stress tool selection, argument accuracy, user simulation and reliability across repeated trials.",
       "intro_zh": "重点考察工具选择、参数准确率、用户模拟，以及重复试验下的可靠性。",
       "items": [
-        {"name": "Tau2-Bench", "type": "benchmark", "url": "https://github.com/sierra-research/tau2-bench", "stars": 2699, "desc_en": "Successor to τ-bench for tool-agent-user interaction in real-world domains, including dual-control settings where the agent and simulated user can both act.", "desc_zh": "τ-bench 的继任者，评测真实领域里的工具—Agent—用户交互，包括 Agent 与模拟用户都能操作环境的双控场景。"},
-        {"name": "Tau-Bench", "type": "benchmark", "url": "https://github.com/sierra-research/tau-bench", "stars": 1538, "desc_en": "Original tool-agent-user benchmark with simulated users and pass^k reliability across repeated trials.", "desc_zh": "原始工具—Agent—用户基准，带模拟用户，并用重复试验的 pass^k 衡量可靠性。"},
-        {"name": "Gorilla / BFCL", "type": "benchmark", "url": "https://github.com/ShishirPatil/gorilla", "stars": 13110, "desc_en": "Gorilla is an API-calling model project; the same repository hosts the Berkeley Function Calling Leaderboard (BFCL) for function-calling evaluation.", "desc_zh": "Gorilla 是函数调用模型项目；同一仓库维护 Berkeley Function Calling Leaderboard（BFCL）做过工具调用评测。"},
-        {"name": "AgentBench", "type": "benchmark", "url": "https://github.com/THUDM/AgentBench", "stars": 3867, "desc_en": "Comprehensive benchmark evaluating LLMs as agents across operating systems, databases, knowledge graphs, web and games.", "desc_zh": "综合基准，在操作系统、数据库、知识图谱、Web 与游戏等多环境中评估作为 Agent 的 LLM。"},
-        {"name": "ToolBench", "type": "benchmark", "url": "https://github.com/OpenBMB/ToolBench", "stars": 5784, "desc_en": "Open platform for training, serving and evaluating tool-augmented LLMs, with API retrieval and tool-use data.", "desc_zh": "训练、服务与评估工具增强 LLM 的开放平台，包含 API 检索和工具使用数据。"}
+        {
+          "name": "Tau2-Bench",
+          "type": "benchmark",
+          "url": "https://github.com/sierra-research/tau2-bench",
+          "stars": 2699,
+          "desc_en": "Successor to τ-bench for tool-agent-user interaction in real-world domains, including dual-control settings where the agent and simulated user can both act.",
+          "desc_zh": "τ-bench 的继任者，评测真实领域里的工具—Agent—用户交互，包括 Agent 与模拟用户都能操作环境的双控场景。"
+        },
+        {
+          "name": "Tau-Bench",
+          "type": "benchmark",
+          "url": "https://github.com/sierra-research/tau-bench",
+          "stars": 1538,
+          "desc_en": "Original tool-agent-user benchmark with simulated users and pass^k reliability across repeated trials.",
+          "desc_zh": "原始工具—Agent—用户基准，带模拟用户，并用重复试验的 pass^k 衡量可靠性。"
+        },
+        {
+          "name": "Gorilla / BFCL",
+          "type": "benchmark",
+          "url": "https://github.com/ShishirPatil/gorilla",
+          "stars": 13110,
+          "desc_en": "Gorilla is an API-calling model project; the same repository hosts the Berkeley Function Calling Leaderboard (BFCL) for function-calling evaluation.",
+          "desc_zh": "Gorilla 是函数调用模型项目；同一仓库维护 Berkeley Function Calling Leaderboard（BFCL）做过工具调用评测。"
+        },
+        {
+          "name": "AgentBench",
+          "type": "benchmark",
+          "url": "https://github.com/THUDM/AgentBench",
+          "stars": 3867,
+          "desc_en": "Comprehensive benchmark evaluating LLMs as agents across operating systems, databases, knowledge graphs, web and games.",
+          "desc_zh": "综合基准，在操作系统、数据库、知识图谱、Web 与游戏等多环境中评估作为 Agent 的 LLM。"
+        },
+        {
+          "name": "ToolBench",
+          "type": "benchmark",
+          "url": "https://github.com/OpenBMB/ToolBench",
+          "stars": 5784,
+          "desc_en": "Open platform for training, serving and evaluating tool-augmented LLMs, with API retrieval and tool-use data.",
+          "desc_zh": "训练、服务与评估工具增强 LLM 的开放平台，包含 API 检索和工具使用数据。"
+        }
       ]
     },
     {
@@ -94,15 +272,78 @@
       "intro_en": "Harnesses for reproducible runs, datasets and assertions. General LLM evaluators are marked where they are primarily components rather than end-to-end agent simulators.",
       "intro_zh": "用来做可复现运行、数据集和断言的框架。主要作为组件评估器而非端到端 Agent 模拟器的通用 LLM 评测工具也一并标注。",
       "items": [
-        {"name": "Inspect AI", "type": "framework", "url": "https://github.com/UKGovernmentBEIS/inspect_ai", "stars": 3664, "desc_en": "Framework for LLM and agent evaluations with datasets, tools, sandboxes, solvers and logs designed for reproducible, inspectable runs.", "desc_zh": "面向 LLM 与 Agent 的评测框架，提供数据集、工具、沙箱、求解器和日志，强调可复现、可检查。"},
-        {"name": "Inspect Evals", "type": "framework", "url": "https://github.com/UKGovernmentBEIS/inspect_evals", "stars": 796, "desc_en": "Community collection of implemented evaluations for Inspect AI across capability, safety and agentic behaviour.", "desc_zh": "基于 Inspect AI 的评测集合，覆盖能力、安全与 Agent 行为。"},
-        {"name": "OpenAI Evals", "type": "framework", "url": "https://github.com/openai/evals", "stars": 20009, "desc_en": "Framework for evaluating LLMs and LLM systems plus an open registry of benchmark tasks.", "desc_zh": "评估 LLM 与 LLM 系统的框架，附带开放的基准任务注册表。"},
-        {"name": "LM Evaluation Harness", "type": "framework", "url": "https://github.com/EleutherAI/lm-evaluation-harness", "stars": 14754, "desc_en": "Widely used harness for few-shot and standardized LLM benchmarks; useful for base-model capability checks behind an agent.", "desc_zh": "广泛使用的 few-shot 与标准化 LLM 基准框架；适合检查 Agent 背后基座模型的能力。"},
-        {"name": "LightEval", "type": "framework", "url": "https://github.com/huggingface/lighteval", "stars": 2619, "desc_en": "All-in-one evaluation toolkit across backends and benchmarks, with emphasis on reproducible model evaluation.", "desc_zh": "跨后端、跨基准的一体化评测工具包，强调模型评测的可复现性。"},
-        {"name": "HELM", "type": "framework", "url": "https://github.com/stanford-crfm/helm", "stars": 2997, "desc_en": "Holistic Evaluation of Language Models: open framework for multi-metric, reproducible evaluation of foundation models.", "desc_zh": "语言模型整体评估框架，用多指标、可复现的方式评估基础模型。"},
-        {"name": "DeepEval", "type": "framework", "url": "https://github.com/confident-ai/deepeval", "stars": 20491, "desc_en": "Pytest-style LLM evaluation framework with agents, RAG metrics, synthetic data and CI integration.", "desc_zh": "Pytest 风格的 LLM 评测框架，支持 Agent、RAG 指标、合成数据和 CI 集成。"},
-        {"name": "Ragas", "type": "framework", "url": "https://github.com/vibrantlabsai/ragas", "stars": 16695, "desc_en": "Evaluation toolkit for RAG pipelines with reference-free metrics for faithfulness, answer relevance and context quality.", "desc_zh": "RAG 管线评测工具包，提供忠实度、答案相关性、上下文质量等无参考指标。"},
-        {"name": "Promptfoo", "type": "framework", "url": "https://github.com/promptfoo/promptfoo", "stars": 28885, "desc_en": "Declarative, CLI-first testing for prompts, agents and RAG, including assertions, model comparisons and red-team probes.", "desc_zh": "声明式、CLI 优先的 prompt、Agent 与 RAG 测试，含断言、模型对比和红队探针。"}
+        {
+          "name": "Inspect AI",
+          "type": "framework",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+          "stars": 3664,
+          "desc_en": "Framework for LLM and agent evaluations with datasets, tools, sandboxes, solvers and logs designed for reproducible, inspectable runs.",
+          "desc_zh": "面向 LLM 与 Agent 的评测框架，提供数据集、工具、沙箱、求解器和日志，强调可复现、可检查。"
+        },
+        {
+          "name": "Inspect Evals",
+          "type": "framework",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals",
+          "stars": 796,
+          "desc_en": "Community collection of implemented evaluations for Inspect AI across capability, safety and agentic behaviour.",
+          "desc_zh": "基于 Inspect AI 的评测集合，覆盖能力、安全与 Agent 行为。"
+        },
+        {
+          "name": "OpenAI Evals",
+          "type": "framework",
+          "url": "https://github.com/openai/evals",
+          "stars": 20009,
+          "desc_en": "Framework for evaluating LLMs and LLM systems plus an open registry of benchmark tasks.",
+          "desc_zh": "评估 LLM 与 LLM 系统的框架，附带开放的基准任务注册表。"
+        },
+        {
+          "name": "LM Evaluation Harness",
+          "type": "framework",
+          "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+          "stars": 14754,
+          "desc_en": "Widely used harness for few-shot and standardized LLM benchmarks; useful for base-model capability checks behind an agent.",
+          "desc_zh": "广泛使用的 few-shot 与标准化 LLM 基准框架；适合检查 Agent 背后基座模型的能力。"
+        },
+        {
+          "name": "LightEval",
+          "type": "framework",
+          "url": "https://github.com/huggingface/lighteval",
+          "stars": 2619,
+          "desc_en": "All-in-one evaluation toolkit across backends and benchmarks, with emphasis on reproducible model evaluation.",
+          "desc_zh": "跨后端、跨基准的一体化评测工具包，强调模型评测的可复现性。"
+        },
+        {
+          "name": "HELM",
+          "type": "framework",
+          "url": "https://github.com/stanford-crfm/helm",
+          "stars": 2997,
+          "desc_en": "Holistic Evaluation of Language Models: open framework for multi-metric, reproducible evaluation of foundation models.",
+          "desc_zh": "语言模型整体评估框架，用多指标、可复现的方式评估基础模型。"
+        },
+        {
+          "name": "DeepEval",
+          "type": "framework",
+          "url": "https://github.com/confident-ai/deepeval",
+          "stars": 20491,
+          "desc_en": "Pytest-style LLM evaluation framework with agents, RAG metrics, synthetic data and CI integration.",
+          "desc_zh": "Pytest 风格的 LLM 评测框架，支持 Agent、RAG 指标、合成数据和 CI 集成。"
+        },
+        {
+          "name": "Ragas",
+          "type": "framework",
+          "url": "https://github.com/vibrantlabsai/ragas",
+          "stars": 16695,
+          "desc_en": "Evaluation toolkit for RAG pipelines with reference-free metrics for faithfulness, answer relevance and context quality.",
+          "desc_zh": "RAG 管线评测工具包，提供忠实度、答案相关性、上下文质量等无参考指标。"
+        },
+        {
+          "name": "Promptfoo",
+          "type": "framework",
+          "url": "https://github.com/promptfoo/promptfoo",
+          "stars": 28885,
+          "desc_en": "Declarative, CLI-first testing for prompts, agents and RAG, including assertions, model comparisons and red-team probes.",
+          "desc_zh": "声明式、CLI 优先的 prompt、Agent 与 RAG 测试，含断言、模型对比和红队探针。"
+        }
       ]
     },
     {
@@ -112,15 +353,86 @@
       "intro_en": "Telemetry platforms for inspecting prompts, tool calls, latency, token cost and evaluation scores from real sessions.",
       "intro_zh": "从真实会话里查看 prompt、工具调用、延迟、token 成本和评测分数的遥测平台。",
       "items": [
-        {"name": "Langfuse", "type": "observability", "url": "https://github.com/langfuse/langfuse", "stars": 39067, "desc_en": "Open-source LLM engineering platform with tracing, evals, prompt management and an OpenTelemetry-based ingest path; self-host or cloud.", "desc_zh": "开源 LLM 工程平台，提供追踪、评测、prompt 管理，基于 OpenTelemetry 采集，可自部署或用云。"},
-        {"name": "Arize Phoenix", "type": "observability", "url": "https://github.com/Arize-ai/phoenix", "stars": 12815, "desc_en": "Open-source AI observability and evaluation with trace inspection, datasets and experiments for RAG and agents.", "desc_zh": "开源 AI 可观测性与评测平台，提供 trace 检查、数据集与实验，适用于 RAG 和 Agent。"},
-        {"name": "Opik", "type": "observability", "url": "https://github.com/comet-ml/opik", "stars": 23723, "desc_en": "Open-source platform to trace, evaluate and monitor LLM applications, RAG systems and agentic workflows.", "desc_zh": "开源平台，用于追踪、评估和监控 LLM 应用、RAG 系统及 Agent 工作流。"},
-        {"name": "OpenLLMetry", "type": "observability", "url": "https://github.com/traceloop/openllmetry", "stars": 7602, "desc_en": "OpenTelemetry-based instrumentation for GenAI applications; sends traces to your existing observability backend.", "desc_zh": "基于 OpenTelemetry 的 GenAI 埋点库，把 trace 发送到你现有的可观测性后端。"},
-        {"name": "AgentOps", "type": "observability", "url": "https://github.com/AgentOps-AI/agentops", "stars": 6042, "desc_en": "Python SDK for agent monitoring, session replay, cost tracking and benchmarking across common agent frameworks.", "desc_zh": "Python SDK，面向常见 Agent 框架提供监控、会话回放、成本追踪和基准评估。"},
-        {"name": "Helicone", "type": "observability", "url": "https://github.com/Helicone/helicone", "stars": 6334, "desc_en": "LLM observability and gateway layer: one-line proxy or async logging for requests, cost, latency and evaluations.", "desc_zh": "LLM 可观测性与网关层：通过代理或异步日志采集请求、成本、延迟和评测。"},
-        {"name": "LangWatch", "type": "observability", "url": "https://github.com/langwatch/langwatch", "stars": 5105, "desc_en": "Open-source agent observability and evaluation for platform teams: trace, test, route and govern agent traffic.", "desc_zh": "面向平台团队的开源 Agent 可观测性与评测：追踪、测试、路由和治理 Agent 流量。"},
-        {"name": "Agenta", "type": "observability", "url": "https://github.com/Agenta-AI/agenta", "stars": 5015, "desc_en": "Workspace for building and operating LLM agents with prompt management, evaluation and observability.", "desc_zh": "用于构建和运营 LLM Agent 的工作台，包含 prompt 管理、评测与可观测性。"},
-        {"name": "OpenInference", "type": "observability", "url": "https://github.com/Arize-ai/openinference", "stars": 1383, "desc_en": "OpenTelemetry instrumentation specs and Python/JS packages for tracing LLM, RAG and agent applications.", "desc_zh": "面向 LLM、RAG 与 Agent 应用的 OpenTelemetry 埋点规范及 Python/JS 包。"}
+        {
+          "name": "Langfuse",
+          "type": "observability",
+          "url": "https://github.com/langfuse/langfuse",
+          "stars": 39067,
+          "desc_en": "Open-source LLM engineering platform with tracing, evals, prompt management and an OpenTelemetry-based ingest path; self-host or cloud.",
+          "desc_zh": "开源 LLM 工程平台，提供追踪、评测、prompt 管理，基于 OpenTelemetry 采集，可自部署或用云。"
+        },
+        {
+          "name": "Arize Phoenix",
+          "type": "observability",
+          "url": "https://github.com/Arize-ai/phoenix",
+          "stars": 12815,
+          "desc_en": "Open-source AI observability and evaluation with trace inspection, datasets and experiments for RAG and agents.",
+          "desc_zh": "开源 AI 可观测性与评测平台，提供 trace 检查、数据集与实验，适用于 RAG 和 Agent。"
+        },
+        {
+          "name": "Opik",
+          "type": "observability",
+          "url": "https://github.com/comet-ml/opik",
+          "stars": 23723,
+          "desc_en": "Open-source platform to trace, evaluate and monitor LLM applications, RAG systems and agentic workflows.",
+          "desc_zh": "开源平台，用于追踪、评估和监控 LLM 应用、RAG 系统及 Agent 工作流。"
+        },
+        {
+          "name": "OpenLLMetry",
+          "type": "observability",
+          "url": "https://github.com/traceloop/openllmetry",
+          "stars": 7602,
+          "desc_en": "OpenTelemetry-based instrumentation for GenAI applications; sends traces to your existing observability backend.",
+          "desc_zh": "基于 OpenTelemetry 的 GenAI 埋点库，把 trace 发送到你现有的可观测性后端。"
+        },
+        {
+          "name": "AgentOps",
+          "type": "observability",
+          "url": "https://github.com/AgentOps-AI/agentops",
+          "stars": 6042,
+          "desc_en": "Python SDK for agent monitoring, session replay, cost tracking and benchmarking across common agent frameworks.",
+          "desc_zh": "Python SDK，面向常见 Agent 框架提供监控、会话回放、成本追踪和基准评估。"
+        },
+        {
+          "name": "Helicone",
+          "type": "observability",
+          "url": "https://github.com/Helicone/helicone",
+          "stars": 6334,
+          "desc_en": "LLM observability and gateway layer: one-line proxy or async logging for requests, cost, latency and evaluations.",
+          "desc_zh": "LLM 可观测性与网关层：通过代理或异步日志采集请求、成本、延迟和评测。"
+        },
+        {
+          "name": "LangWatch",
+          "type": "observability",
+          "url": "https://github.com/langwatch/langwatch",
+          "stars": 5105,
+          "desc_en": "Open-source agent observability and evaluation for platform teams: trace, test, route and govern agent traffic.",
+          "desc_zh": "面向平台团队的开源 Agent 可观测性与评测：追踪、测试、路由和治理 Agent 流量。"
+        },
+        {
+          "name": "Agenta",
+          "type": "observability",
+          "url": "https://github.com/Agenta-AI/agenta",
+          "stars": 5015,
+          "desc_en": "Workspace for building and operating LLM agents with prompt management, evaluation and observability.",
+          "desc_zh": "用于构建和运营 LLM Agent 的工作台，包含 prompt 管理、评测与可观测性。"
+        },
+        {
+          "name": "OpenInference",
+          "type": "observability",
+          "url": "https://github.com/Arize-ai/openinference",
+          "stars": 1383,
+          "desc_en": "OpenTelemetry instrumentation specs and Python/JS packages for tracing LLM, RAG and agent applications.",
+          "desc_zh": "面向 LLM、RAG 与 Agent 应用的 OpenTelemetry 埋点规范及 Python/JS 包。"
+        },
+        {
+          "name": "NeoMundi n8n connector",
+          "type": "observability",
+          "url": "https://github.com/neomundi-io/n8n-nodes-neomundi",
+          "stars": 0,
+          "desc_en": "Compare reported signals at matching steps across n8n missions; offline replay uses fixed inputs and does not attest the provider usage.",
+          "desc_zh": "比较两次 n8n 任务中对应步骤的观测值；离线回放使用固定输入，不能独立证明供应商实际用量。"
+        }
       ]
     },
     {
@@ -130,8 +442,22 @@
       "intro_en": "Open agents that are widely used as research baselines and can be pointed at the benchmarks above.",
       "intro_zh": "常被用作研究基线的开源 Agent，可以直接接入上面的基准。",
       "items": [
-        {"name": "SWE-agent", "type": "framework", "url": "https://github.com/SWE-agent/SWE-agent", "stars": 21039, "desc_en": "Agent-computer interface for software engineering tasks; a widely used baseline on SWE-bench and related issue-resolution suites.", "desc_zh": "面向软件工程任务的 Agent—计算机接口，是 SWE-bench 及相关 issue 修复基准上的常用基线。"},
-        {"name": "OpenHands", "type": "framework", "url": "https://github.com/OpenHands/OpenHands", "stars": 96400, "desc_en": "Open AI-driven development agent platform that can be run against coding and computer-use evaluation environments.", "desc_zh": "开放 AI 开发 Agent 平台，可接入编码与计算机操作评测环境。"}
+        {
+          "name": "SWE-agent",
+          "type": "framework",
+          "url": "https://github.com/SWE-agent/SWE-agent",
+          "stars": 21039,
+          "desc_en": "Agent-computer interface for software engineering tasks; a widely used baseline on SWE-bench and related issue-resolution suites.",
+          "desc_zh": "面向软件工程任务的 Agent—计算机接口，是 SWE-bench 及相关 issue 修复基准上的常用基线。"
+        },
+        {
+          "name": "OpenHands",
+          "type": "framework",
+          "url": "https://github.com/OpenHands/OpenHands",
+          "stars": 96400,
+          "desc_en": "Open AI-driven development agent platform that can be run against coding and computer-use evaluation environments.",
+          "desc_zh": "开放 AI 开发 Agent 平台，可接入编码与计算机操作评测环境。"
+        }
       ]
     }
   ]
